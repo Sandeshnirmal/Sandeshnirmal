@@ -20,8 +20,8 @@
 ## ⚡ GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sandeshnirmal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A78BFA&text_color=C9D1D9"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sandeshnirmal&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=00D9FF&currStreakLabel=00D9FF"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Sandeshnirmal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats"/>
+  <img width="48%" src="https://streak-stats.demolab.com?user=Sandeshnirmal&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 </p>
 
 ## 📊 Contribution Activity
@@ -33,7 +33,7 @@
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandeshnirmal&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"/>
+  <img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sandeshnirmal&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
 </p>
 
 ## 🏆 GitHub Achievements
